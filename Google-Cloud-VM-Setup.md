@@ -23,17 +23,19 @@ Once you have successfully installed and setup the Google Cloud SDK and initiali
 
 ### 2. Redeem the GCP coupon, enable Compute Engine API and Request GPU Quotas
 
-Click on this link to [redeem your Coupon](https://cloud.google.com/billing/docs/how-to/edu-grants#redeem). But make sure you login to GCP with your **COLUMBIA ACCOUNT**.
+Click on this link to [redeem your Coupon](https://cloud.google.com/billing/docs/how-to/edu-grants#redeem). But make sure you login to GCP with your **columbia.edu ACCOUNT**.
 
 This should lead you to setup a billing account, it should be called *Billing Account for education*. Renaming of this billing account by clicking on this button and rename it to something distinctive. ![renaming your billing account](images/new/renaming_billing_account.png)
 
 
-Login to Google Cloud using your `columbia.edu` account. Navigate to your console, and then activate your free trial. This will only appear if you are logging in to the console for the first time. 
-
 <!-- ![activate](images/activate_gcp.png) -->
 
 
-Once you've done so, create a new project from the console home page. If you are using the course coupons, make sure you choose the billing account associated with E4750(the one you renamed earlier) as the billing account for this project. Then, nagivate to the side pane and look for the `Compute Engine`. Click here to enable the API for your new project.
+Once you've done so, go to the console page and click on the project manager dropdown menu and create a new project, name it uniquely to your liking. If you are using the course coupons, make sure you choose the billing account associated with E4750(the one you renamed earlier) as the billing account for this project. 
+
+![new Project](images/new/init_a_new_project.png)
+
+Then, nagivate to the side pane and look for the `Compute Engine`. Click here to enable the API for your new project.
 
 <!-- ![enableCompute](images/enabling_compute.png) -->
 ![enableCompute](images/new/compute_engine_enable.png)
