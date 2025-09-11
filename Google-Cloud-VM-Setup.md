@@ -7,7 +7,7 @@ The GCP platform provides several services for remote compute, storage and netwo
 
 In case you run out of the free credits, the course can accommodate student requests for additional Cloud credits through coupons. 
 
-#### A video tutorial for the setup for GCP (until firewall setup) is linked [here](https://drive.google.com/drive/folders/1s1eNjyXZfVcbPXY1PtTQF9FJtVd-a61w?usp=drive_link) in the 2024Fall Student folder of the course gdrive.(Currently doesn't work, fixing... , Please follow the text tutorial for now)
+#### A video tutorial for the setup for GCP (only from Compute Engine API enabling until firewall setup) is linked [here](https://drive.google.com/drive/folders/1s1eNjyXZfVcbPXY1PtTQF9FJtVd-a61w?usp=drive_link) in the 2024Fall Student folder of the course gdrive.(Currently doesn't work, fixing... , Please follow the text tutorial for now)
 
 ### Reminder: Turn off(stop) your VM when you are not using the instance. 
 Since GCP is billed hourly, in order to save credits for use throughout the semester, please turn off your VM when you don't use it. 
