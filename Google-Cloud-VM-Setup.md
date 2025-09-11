@@ -21,7 +21,7 @@ First, you must make sure you have the Google Cloud SDK installed on your system
 
 Once you have successfully installed and setup the Google Cloud SDK and initialized the desired settings and project, proceed as outlined below.
 
-### 2. Enable Compute Engine API and Request GPU Quotas
+### 2. Redeem the GCP coupon, enable Compute Engine API and Request GPU Quotas
 
 Login to Google Cloud using your `columbia.edu` account. Navigate to your console, and then activate your free trial. This will only appear if you are logging in to the console for the first time. 
 
