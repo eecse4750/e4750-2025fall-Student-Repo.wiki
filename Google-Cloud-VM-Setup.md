@@ -217,7 +217,7 @@ For example if your virtual environment is called "cuda_cl", go to the directory
 ```shell
 # FOR REFERENCE - DO NOT RUN
 #############################
-$source cuda_cl/bin/activate#
+source cuda_cl/bin/activate#
 #############################
 # CONTINUE TO RUN FROM NOW
 ```
