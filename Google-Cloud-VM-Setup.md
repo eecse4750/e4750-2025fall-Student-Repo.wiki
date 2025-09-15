@@ -200,7 +200,8 @@ options nvidia NVreg_RestrictProfilingToAdminUsers=0
 
 ```
 sudo update-initramfs -u
-sudo reboot # reboot system
+sudo reboot # reboot system, this will fail your connection
+# please press retry after a while
 ```
 
 
