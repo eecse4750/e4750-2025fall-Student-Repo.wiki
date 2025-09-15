@@ -89,7 +89,7 @@ Choose the boot image as shown. Ubuntu 22.04 LTS x86 image is used.
 
 ![imageVM](images/new/boot_image_config.png)
 
-
+Then click on the *Networking* tab on the left
 
 Ensure that you enable the two checkboxes for network access:
 * Allow HTTP traffic
