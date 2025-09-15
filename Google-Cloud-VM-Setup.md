@@ -84,6 +84,8 @@ Click on Create Instance on the banner.
 
 ![cpuVM](images/new/machine_configuration_gcp.png)
 
+**Do not click on the create button, navigate to the left side of the tab and click on OS and Storage.
+
 ### 3. Choosing a boot image
 
 Choose the boot image as shown. Ubuntu 22.04 LTS x86 image is used.
