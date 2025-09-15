@@ -348,8 +348,14 @@ http://34.16.248.133:9999/
 ```
 sudo apt install gh -y # install the github CLI
 gh auth login # authorize the gh on your machine
-# then click enter all the way through, follow the instruction and go to https://github.com/login/device, enter the code 
+# then click enter all the way through(login with browser), follow the instruction and go to https://github.com/login/device, enter the code and click enter.
 
+Learn about git in 
+# Then clone your repo(after you accept the Github classroom assignment)
+# Work in the repo with jupyter notebook
+# add all files in the repo 
+# commit changes in the repo
+# push the repo to the remote
 ```
 
 ## Note: Turn off(stop) your VM when you are not using the instance. 
