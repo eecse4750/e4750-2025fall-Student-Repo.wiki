@@ -168,7 +168,7 @@ nano ~/.bashrc
 
 
 ```bash
-# save the file (^S) and exit (^X)
+# save the file (ctrl+S) and exit (ctrl+X)
 # Now run this command to execute the exports and add the new paths to the environment
 source ~/.bashrc
 
@@ -187,11 +187,14 @@ nvcc --version
 This is a common error that appears after successful installation of the toolkit. We need to perform the below steps to resolve it.
 
 ```shell
-# In the folder /etc/modprobe.d - create a file nvprof.conf (sudo nano /etc/modprobe.d/nvprof.conf)
-# Add the following line to the file - use nano editor as above
+# In the folder /etc/modprobe.d - create a file nvprof.conf
+sudo nano /etc/modprobe.d/nvprof.conf
+# Add the following line to the file 
 options nvidia NVreg_RestrictProfilingToAdminUsers=0
 
 # save the file and close it
+# ctrl+s to save  and then ctrl+x to exit
+
 # run the following commands
 ```
 
