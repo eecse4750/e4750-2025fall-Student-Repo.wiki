@@ -220,7 +220,7 @@ $source cuda_cl/bin/activate#
 
 ``` bash
 #1.(Update system)
-sudo apt update && sudo apt upgrade -y
+sudo apt update -y
 
 #2. Install pre-requisites
 
