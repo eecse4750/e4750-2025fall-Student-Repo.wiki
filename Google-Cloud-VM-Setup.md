@@ -354,7 +354,7 @@ sudo apt install gh -y # install the github CLI
 gh auth login # authorize the gh on your machine
 # then click enter all the way through(login with browser), follow the instruction and go to https://github.com/login/device, enter the code and click enter.
 
-Learn about git in 
+Learn about git by yourself, here is a brief tutorial on the workflow
 # Then clone your repo(after you accept the Github classroom assignment)
 # Work in the repo with jupyter notebook
 # add all files in the repo 
