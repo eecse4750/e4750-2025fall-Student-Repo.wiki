@@ -329,7 +329,7 @@ ncu --target-processes all -o test_ncu_report python3 install_check.py # this sh
 #####################################################################
 c.NotebookApp.ip = "*"                                               
 c.NotebookApp.open_browser = False                                   
-c.NotebookApp.port = 9999 # replace with other number - 8080 e.g     
+c.NotebookApp.port = 9999 
 #####################################################################
 ```
 Once you are done adding these lines, press ctrl+s followed by ctrl+x (or ctrl+x and follow instructions to save file)
