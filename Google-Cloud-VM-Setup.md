@@ -78,7 +78,8 @@ Go to your Google Cloud Console and look for the Compute Engine in the side pane
 Click on Create Instance on the banner.
 
 * You may choose any name you want to; an example is shown.
-* Select a region the region (e.g. `us-east1`) and a zone (e.g. `us-east1-c`). Note that this stage might prove to be non trivial as finding a region that has an availability of the right compute resources (NVIDIA T4 GPU) can take a few trials. 
+* Select any region(e.g. `us-east1`) and any zone (e.g. `us-east1-c`). Note that this stage might prove to be non trivial as finding a region that has an availability of the right compute resources (NVIDIA T4 GPU) can take a few trials, and that some region-zone combination might not have a GPU, please be patient and try multiple times.
+
 * For uniformity in assignments, make sure you choose the same processor and GPU configurations. You may choose other options if you are using this tutorial to create a VM for a personal project - but keep in mind that the running costs will rise with some configurations. Keep an eye on the estimate on the far right of the page. 
 
 ![cpuVM](images/new/machine_configuration_gcp.png)
