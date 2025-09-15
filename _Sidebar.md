@@ -3,7 +3,7 @@
 2. Tutorials
   * Google Cloud
     * [Google Cloud VM Setup](Google-Cloud-VM-Setup)
-    * [VM GUI Setup](VM-GUI-Setup)
+    * [VM GUI Setup(Dont do this for assignment-1)](VM-GUI-Setup)
   * Code
     * [Python](Getting-Started-With-Python)
     * [PyCUDA Tutorial](PyCUDA-Tutorial)
