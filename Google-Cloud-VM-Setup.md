@@ -298,11 +298,11 @@ Once you are done adding these lines, press ctrl+s followed by ctrl+x (or ctrl+x
 
 
 
-If you can import without any errors, the installation was successful. This can be followed by additional setup of jupyter lab/ notebook for developing python code.
+If you can import without any errors, the installation was successful.
 
 Test ncu(the profiler) with the following - 
 ```shell
-ncu --target-processes all -o your_report python your_script.py
+ncu --target-processes all -o test_ncu_report python3 install_check.py # this should ran without errors
 ```
 
 ```bash
@@ -343,6 +343,13 @@ Once you are done adding these lines, press ctrl+s followed by ctrl+x (or ctrl+x
 (cuda_cl)$ jupyter notebook
 # Go back to your GCP VM instance page, look for the External IP and append it with the port you used(e.g 9999), open your browser and enter
 http://34.16.248.133:9999/
+```
+## Go back to your GCP VM instance page, Boot up another SSH Shell
+```
+sudo apt install gh -y # install the github CLI
+gh auth login # authorize the gh on your machine
+# then click enter all the way through, follow the instruction and go to https://github.com/login/device, enter the code 
+
 ```
 
 ## Note: Turn off(stop) your VM when you are not using the instance. 
