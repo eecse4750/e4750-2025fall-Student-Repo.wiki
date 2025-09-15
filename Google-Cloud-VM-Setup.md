@@ -306,7 +306,7 @@ If you can import without any errors, the installation was successful.
 
 Test ncu(the profiler) with the following - 
 ```shell
-ncu --target-processes all -o test_ncu_report python3 install_check.py # this should ran without errors
+ncu --target-processes all -o test_ncu_report python3 install_check.py # this should ran without errors, warning is fine.
 ```
 
 ```bash
