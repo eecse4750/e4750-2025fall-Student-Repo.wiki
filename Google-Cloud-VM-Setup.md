@@ -23,7 +23,7 @@ Once you have successfully installed and setup the Google Cloud SDK and initiali
 
 ### 2. Redeem the GCP coupon, enable Compute Engine API and Request GPU Quotas
 
-Click on this link to [redeem your Coupon](https://cloud.google.com/billing/docs/how-to/edu-grants#redeem). But make sure you login to GCP with your **{UNI}.edu ACCOUNT**.
+Click on this link to [redeem your Coupon](https://cloud.google.com/billing/docs/how-to/edu-grants#redeem). But make sure you login to GCP with your **UNI@columbia.edu ACCOUNT**.
 
 This should lead you to setup a billing account, it should be called *Billing Account for education*. Renaming of this billing account by clicking on this button and rename it to something distinctive. ![renaming your billing account](images/new/renaming_billing_account.png)
 
