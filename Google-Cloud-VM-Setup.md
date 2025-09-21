@@ -135,6 +135,7 @@ cat /proc/version # This shows the kernel info like "Linux version 6.8.0-1036-gc
 
 # If the two version has any mismatch, re-configure the gcc installed in the system to align with the version showed with the kernel.
 sudo apt-get install gcc-12 # if the kernel is built with gcc version 12
+sudo apt-get install g++-12 
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-12 12  # if the kernel is built with gcc version 12
 
 #2. (This will download the toolkit installer run file)
