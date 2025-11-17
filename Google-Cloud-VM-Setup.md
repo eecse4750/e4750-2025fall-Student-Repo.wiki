@@ -127,7 +127,7 @@ The installation of the cuda toolkit including the nvidia cuda driver and profil
 ```bash
 #0. (Build system essentials - contains requirements essential to install cuda toolkit)
 sudo apt update
-sudo apt install build-essential
+sudo apt install build-essential dkms
 
 #1. (Make sure the GCC compiler for the linux kernel matches the gcc version installed, if not, install and configure another version of gcc)
 gcc --version # This shows the current gcc installed in the system, should show a string like this: gcc (Ubuntu 12.3.0-1ubuntu1~22.04.2) **12.3.0**, where 12.3.0 is the current gcc version installed.
