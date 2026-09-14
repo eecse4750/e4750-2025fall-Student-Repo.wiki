@@ -5,9 +5,8 @@
 The GCP platform provides several services for remote compute, storage and networking, with a particular focus on machine learning and big data. For this course, you will be using the Compute Engine service to create Virtual Machine (VM) instances, and will be executing all your assignments and projects on these VM instances. 
 
 
-In case you run out of the free credits, the course can accommodate student requests for additional Cloud credits through coupons. 
+In case you run out of the free credits, the course can accommodate student requests for additional Cloud credits through coupons. Please be mindful of coupon usage. The availability is limited for Fall 2026.
 
-#### A video tutorial for the setup for GCP (only from Step 2-2 enabling until python setup) is in the files section on canvas, please complete with the guide first till that step, and then do the rest according to that video.
 
 ### Reminder: Turn off(stop) your VM when you are not using the instance. 
 Since GCP is billed hourly, in order to save credits for use throughout the semester, please turn off your VM when you don't use it. 
@@ -23,7 +22,11 @@ Once you have successfully installed and setup the Google Cloud SDK and initiali
 
 ### 2. Redeem the GCP coupon, enable Compute Engine API and Request GPU Quotas
 
-Click on this link to [redeem your Coupon](https://cloud.google.com/billing/docs/how-to/edu-grants#redeem). But make sure you login to GCP with your **UNI@columbia.edu ACCOUNT** (Do not use Jone.Doe@columbia.edu as it will fail in several databases).
+**[IMPORTANT - NEW FOR 2026]** Columbia has disabled the use of External IPs (and restricted internet access) for GCP projects inside the Columbia organization. If you set up GCP with your Columbia account (LionMail / `UNI@columbia.edu`), you will **not** be able to reach your Jupyter server through `http://<ExternalIP>:9999` as described later in this guide. Therefore, **use your PERSONAL Google account (e.g. a Gmail address) for everything in this guide - DO NOT USE `UNI@columbia.edu`.**
+
+Click on this link to [redeem your Coupon](https://console.cloud.google.com/education). Fill in your name and your **personal** email address, and make sure you are logged in to GCP with that same personal account (check the account icon at the top right of the console). Your coupon is tied to a single account, so always sign in with the same personal account for the rest of the semester.
+
+If you accidentally redeem the coupon with your Columbia account, your VM will have no External IP and no internet access. You will have to set up a **Cloud Router and Cloud NAT** for your VM's VPC network (Network Services -> Cloud NAT -> Create) so that the VM can reach the internet for the `apt`/`wget`/`pip` installation steps below. Note that NAT only provides outbound access; to open Jupyter in your browser you will still need to SSH with port forwarding (`gcloud compute ssh <INSTANCE> --project=<PROJECT> --zone=<ZONE> --tunnel-through-iap -- -L 9999:localhost:9999`) and use `http://localhost:9999` instead of the External IP.
 
 This should lead you to setup a billing account, it should be called *Billing Account for education*. Renaming of this billing account by clicking on this button and rename it to something distinctive. ![renaming your billing account](images/new/renaming_billing_account.png)
 
@@ -56,7 +59,7 @@ You will now be prompted to enter a new value for the quota. You may enter 1 and
 
 ![quotachange](images/new/request_quota.png)
 
-You will be prompted next to enter you contact information. Since you will be using your lionmail id for setting up GCP, the same will be input in the email section.
+You will be prompted next to enter your contact information. Use the same personal email address that you used to redeem the coupon.
 
 ## Step-2: Creating the VM 
 
