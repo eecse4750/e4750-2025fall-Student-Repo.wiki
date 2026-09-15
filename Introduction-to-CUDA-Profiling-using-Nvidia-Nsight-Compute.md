@@ -1,9 +1,4 @@
-# Introduction to CUDA Profiling using Nvidia Nsight Compute
-Relevant Links:
-1. https://developer.nvidia.com/nsight-compute
-2. https://developer.nvidia.com/tools-overview/nsight-compute/get-started
-3. https://docs.nvidia.com/nsight-compute/NsightComputeCli/index.html
-
+# Introduction to CUDA Profiling using Nvidia Nsight
 
 ## What is profiling?
 
@@ -41,7 +36,14 @@ sudo reboot
 ```
 
 
-## Profiling with `Nsight Compute`
+## Part 1: Nsight Compute
+
+Relevant Links:
+1. https://developer.nvidia.com/nsight-compute
+2. https://developer.nvidia.com/tools-overview/nsight-compute/get-started
+3. https://docs.nvidia.com/nsight-compute/NsightComputeCli/index.html
+
+### Profiling with `Nsight Compute`
 
 Run a command in the same vein as example below.
 ```shell
@@ -74,7 +76,7 @@ Also, make sure your code is executable by running:
 $ chmod u+x my_pycuda_code.py
 ```
 
-## Viewing the profiling result with Nsight Compute GUI
+### Viewing the profiling result with Nsight Compute GUI
 
 Note: For this you may first setup a GUI using VNC Viewer, please refer to https://github.com/eecse4750/e4750_2021Fall_students_repo/wiki/VM-GUI-Setup for instructions.
 <!-- 
@@ -86,4 +88,33 @@ nv-nsight-cu metrics.nsight-cuprof-report
 
 <!-- Please ignore the output on the CLI. (should be a bunch of warnings/errors). -->
 
-You can also install the Nsight Compute software on your local PC/Mac through [this](https://developer.nvidia.com/tools-overview/nsight-compute/get-started) link. After you run the CLI command on the cloud and generate the output report, you can download the report onto your local system and visualize it using the already installed Nsight software. 
+You can also install the Nsight Compute software on your local PC/Mac through [this](https://developer.nvidia.com/tools-overview/nsight-compute/get-started) link. After you run the CLI command on the cloud and generate the output report, you can download the report onto your local system and visualize it using the already installed Nsight software.
+
+## Part 2: Nsight Systems
+
+Relevant Links:
+1. https://developer.nvidia.com/nsight-systems
+2. https://developer.nvidia.com/nsight-systems/get-started
+3. https://docs.nvidia.com/nsight-systems/UserGuide/index.html
+
+### Profiling with `Nsight Systems`
+
+While Nsight Compute looks *inside* a single kernel (memory throughput, occupancy, warp stalls, etc.), Nsight Systems looks at the *whole program* as a timeline: when each kernel was launched, how long host-to-device / device-to-host memory copies took, and where the CPU (your Python code) was sitting idle waiting for the GPU. Use Nsight Systems first to find out *which* part of your program is slow, and then Nsight Compute to find out *why* that kernel is slow.
+
+Nsight Systems (`nsys`) is installed together with the CUDA toolkit, so no additional installation is needed on the VM. Run a command in the same vein as example below.
+```shell
+(cuda_cl)$ nsys profile -o timeline python test.py
+```
+To also record the CPU side (system calls, host functions) together with the GPU activity:
+```shell
+(cuda_cl)$ nsys profile --trace=cuda,nvtx,osrt -o <output_name> python <your_script>.py
+```
+This command will profile the code in test.py and generate a report with file name: "timeline.nsys-rep". If a report with the same name already exists, add `--force-overwrite true` to the command.
+
+Note that unlike `ncu`, `nsys` does not need the `--target-processes all` flag, and basic tracing does not require the "Prerequisite for running on GCP VM" steps above (they are only needed if you enable GPU metrics sampling with `--gpu-metrics-device`).
+
+### Viewing the profiling result with Nsight Systems GUI
+
+Note: For this you may first setup a GUI using VNC Viewer, please refer to https://github.com/eecse4750/e4750_2021Fall_students_repo/wiki/VM-GUI-Setup for instructions.
+
+You can also install the Nsight Systems software on your local PC/Mac through [this](https://developer.nvidia.com/nsight-systems/get-started) link. After you run the CLI command on the cloud and generate the `.nsys-rep` report, you can download the report onto your local system and open it (File -> Open) using the already installed Nsight Systems software. The timeline view shows CUDA API calls, kernel executions and memory transfers on separate rows so you can see how they overlap in time.
