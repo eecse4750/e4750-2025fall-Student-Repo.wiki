@@ -10,7 +10,7 @@
     * [Indexing in CUDA & OpenCL](Indexing-in-OpenCL-&-CUDA)
 3. Concepts and Additional How-Tos
 
-  * [CUDA Profiling using Nvidia Nsight Compute](Introduction-to-CUDA-Profiling-using-Nvidia-Nsight-Compute)
+  * [CUDA Profiling using Nvidia Nsight](Introduction-to-CUDA-Profiling-using-Nvidia-Nsight)
   * [CUDA Cores v. Threads](CUDA-threads-v-cores)
   * [Data Types](Basic-Data-Type)
   * [Timing execution in PyOpenCL](OpenCL-event-profiling)
