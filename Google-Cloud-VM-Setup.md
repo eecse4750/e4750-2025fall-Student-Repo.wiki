@@ -24,7 +24,9 @@ Once you have successfully installed and setup the Google Cloud SDK and initiali
 
 **[IMPORTANT - NEW FOR 2026]** Columbia has disabled the use of External IPs (and restricted internet access) for GCP projects inside the Columbia organization. If you set up GCP with your Columbia account (LionMail / `UNI@columbia.edu`), you will **not** be able to reach your Jupyter server through `http://<ExternalIP>:9999` as described later in this guide. Therefore, **use your PERSONAL Google account (e.g. a Gmail address) for everything in this guide - DO NOT USE `UNI@columbia.edu`.**
 
-Click on this link to [redeem your Coupon](https://console.cloud.google.com/education). Fill in your name and your **personal** email address, and make sure you are logged in to GCP with that same personal account (check the account icon at the top right of the console). Your coupon is tied to a single account, so always sign in with the same personal account for the rest of the semester.
+Click on this link to [redeem your Coupon](https://console.cloud.google.com/education). Fill in your name and your **personal** email address ${\color{red}\textbf{(REDEEM ONLY WITH YOUR PERSONAL EMAIL - NOT YOUR COLUMBIA LIONMAIL)}}$, and make sure you are logged in to GCP with that same personal account (check the account icon at the top right of the console). Your coupon is tied to a single account, so always sign in with the same personal account for the rest of the semester.
+
+![coupon redemption](images/cloud_coupon_redemption.png)
 
 If you accidentally redeem the coupon with your Columbia account, your VM will have no External IP and no internet access. You will have to set up a **Cloud Router and Cloud NAT** for your VM's VPC network (Network Services -> Cloud NAT -> Create) so that the VM can reach the internet for the `apt`/`wget`/`pip` installation steps below. Note that NAT only provides outbound access; to open Jupyter in your browser you will still need to SSH with port forwarding (`gcloud compute ssh <INSTANCE> --project=<PROJECT> --zone=<ZONE> --tunnel-through-iap -- -L 9999:localhost:9999`) and use `http://localhost:9999` instead of the External IP.
 

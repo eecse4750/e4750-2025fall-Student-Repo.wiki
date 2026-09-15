@@ -1,4 +1,4 @@
-# EECS E4750: Heterogeneous Computing for Signal and Data Processing (Fall 2025)
+# EECS E4750: Heterogeneous Computing for Signal and Data Processing (Fall 2026)
 
 This is the course wiki. In the sidebar you will find navigation links to reference material, including environment setup instructions, tutorials and upcoming (and eventually, past) assignments. 
 
@@ -25,7 +25,7 @@ Email: zk2172@columbia.edu
 ### Teaching Assistant(s)
 email [e4750TAs@columbia.edu](mailto:e4750TAs@columbia.edu)
 
-2025 Fall: Ian Li, Liam McHugh
+2026 Fall: Dakshinamoorthy A, Aaron Cherian & Lei Chi
 
 Office Hours: TBD, link on courseworks
 
